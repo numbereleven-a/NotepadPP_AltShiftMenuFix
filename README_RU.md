@@ -98,3 +98,18 @@ AltShiftMenuFix распространяется на условиях
 
 [![GitHub Latest](https://img.shields.io/github/v/release/numbereleven-a/NotepadPP_AltShiftMenuFix)](https://github.com/numbereleven-a/NotepadPP_AltShiftMenuFix/releases/latest)
 [![GitHub Downloads](https://img.shields.io/github/downloads/numbereleven-a/NotepadPP_AltShiftMenuFix/total)](https://github.com/numbereleven-a/NotepadPP_AltShiftMenuFix/releases)
+
+## ☕ Поддержать разработку
+
+Если проект оказался полезен, вы можете поддержать его дальнейшее развитие.
+
+- **Boosty** — [boosty.to/numbereleven](https://boosty.to/numbereleven)
+- **Telegram Wallet** — USDT в сети TON
+
+![QR-код кошелька TON](.github/assets/TON.png)
+
+~~~
+UQCPR4mSZ_FgQ54Ng-0pHg8ZuBA3OtPQFccw9CKCyFGWBPFU
+~~~
+
+Спасибо за поддержку!
